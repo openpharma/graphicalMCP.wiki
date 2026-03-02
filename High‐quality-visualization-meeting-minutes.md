@@ -1,3 +1,38 @@
+# 2026/03/02
+
+## Minutes
+
+- FP shiny demo - visnetwork
+  - visnetwork not static, js-based
+  - visnetwork great for interactive
+  - powerful for editing nodes and edges, esp. with context menu
+  - **decision point**: visnetwork likely best option for shiny, will need alternate for static
+- visualisation data format
+  - visnetwork can export a viz format
+  - gmcplite can export a viz
+  - explore defining our own viz format that works across tools
+- DR ggnetwork demo
+  - ggplot-based, default & custom node locations, edge curvature/edges dodge each other
+  - nodes can swallow arrowheads, edge labels can be vague
+- additional feature idea: gganimate for rejection sequence
+
+## Action Items
+
+- All: Continue researching and tweaking your package of interest
+- FP: Send visnetwork viz data object export, or reprex
+- KA: Send gmcplite viz data object export, or reprex
+- DR: Send ggnetwork script
+
+## Attendees
+
+- Keaven Anderson
+- Frank Bretz
+- David Robertson
+- Friedrich Pahlke
+- Dong Xi
+- Ethan Brockmann
+
+
 # 2026/01/30
 
 ## Minutes
